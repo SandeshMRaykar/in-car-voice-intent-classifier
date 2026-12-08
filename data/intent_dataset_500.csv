@@ -1,0 +1,501 @@
+id,text,domain,intent,split
+1,turn up the heat,climate,temp_up,train
+2,could you please turn up the temperature a bit?,climate,temp_up,test
+3,can you raise the cabin heat? It's chilly tonight.,climate,temp_up,train
+4,please crank up the heat for our drive,climate,temp_up,train
+5,make the cabin a bit warmer,climate,temp_up,test
+6,let's make it a bit warmer inside,climate,temp_up,train
+7,can we have it a notch warmer in here?,climate,temp_up,train
+8,how about making it warmer?,climate,temp_up,train
+9,raise the cabin temperature to 78,climate,temp_up,train
+10,Raise the cabin temperature,climate,temp_up,test
+11,Warm up the car please,climate,temp_up,train
+12,The directions are hard to follow with this cold air blasting.,climate,temp_up,train
+13,My nose is running while I'm trying to focus on these directions.,climate,temp_up,train
+14,I'm freezing,climate,temp_up,test
+15,My hands are numb,climate,temp_up,train
+16,It's way too cold in here,climate,temp_up,train
+17,"Brrr, I can see my breath",climate,temp_up,train
+18,I can't feel my fingers anymore,climate,temp_up,train
+19,It feels like a refrigerator in here,climate,temp_up,train
+20,I'm shivering over here,climate,temp_up,test
+21,Why is it so chilly in this car,climate,temp_up,train
+22,I wish it were a little cozier in here,climate,temp_up,test
+23,I forgot my jacket and I'm cold,climate,temp_up,train
+24,"make it cooler in here, will ya?",climate,temp_down,train
+25,lower the temperature inside the car.,climate,temp_down,test
+26,i need the temperature to be a bit cooler,climate,temp_down,train
+27,make the temperature cooler in here!,climate,temp_down,test
+28,"the heat is too much, lower the temperature.",climate,temp_down,train
+29,i would like to adjust the temperature to cooler,climate,temp_down,train
+30,"it feels way too hot, lower the temp.",climate,temp_down,test
+31,can you make the cabin cooler for my comfort?,climate,temp_down,train
+32,"I feel a bit hot, please lower the temperature a little.",climate,temp_down,train
+33,Decrease the heat by three degrees,climate,temp_down,train
+34,Can you turn down the heater,climate,temp_down,train
+35,I'm getting uncomfortably warm watching this video on the dashboard screen.,climate,temp_down,train
+36,It's boiling in here,climate,temp_down,test
+37,I'm roasting,climate,temp_down,train
+38,I'm starting to sweat,climate,temp_down,test
+39,It's like an oven in this car,climate,temp_down,train
+40,I'm burning up,climate,temp_down,train
+41,It's way too hot in here,climate,temp_down,train
+42,My shirt is sticking to me,climate,temp_down,test
+43,This car is a sauna,climate,temp_down,train
+44,I'm overheating,climate,temp_down,train
+45,It's stifling hot,climate,temp_down,train
+46,I can't take this heat anymore,climate,temp_down,train
+47,set the ac fan speed to high.,climate,fan_up,train
+48,"increase the fan speed a bit, please.",climate,fan_up,train
+49,"how about a change in the fan speed, a little faster?",climate,fan_up,train
+50,could you set the fan to maximum speed?,climate,fan_up,train
+51,raise the fan speed a little; i'm feeling warm.,climate,fan_up,test
+52,increase the air conditioning fan speed!,climate,fan_up,test
+53,set the fan to high speed; i need a breeze!,climate,fan_up,test
+54,increase the fan speed for the ac,climate,fan_up,train
+55,i want to increase the fan speed,climate,fan_up,train
+56,Make the fan stronger,climate,fan_up,train
+57,Increase the airflow,climate,fan_up,train
+58,I can barely feel any air coming out,climate,fan_up,test
+59,The air is so weak,climate,fan_up,train
+60,It's not circulating at all in here,climate,fan_up,train
+61,I can hardly tell the vents are on,climate,fan_up,train
+62,The air feels dead in here,climate,fan_up,train
+63,There's hardly any airflow back here,climate,fan_up,train
+64,I can't feel a breeze from the vents,climate,fan_up,train
+65,The vents are barely doing anything,climate,fan_up,train
+66,It takes forever for the air to reach me,climate,fan_up,train
+67,I want more air coming through,climate,fan_up,test
+68,That trickle of air isn't cutting it,climate,fan_up,test
+69,The air coming out is so faint,climate,fan_up,train
+70,lower the fan speed a bit,climate,fan_down,test
+71,please lower the fan speed.,climate,fan_down,test
+72,slow down the fan speed a notch.,climate,fan_down,train
+73,can you adjust the fan speed down?,climate,fan_down,train
+74,set the fan to low speed.,climate,fan_down,train
+75,"turn the fan speed to low, okay?",climate,fan_down,train
+76,can we reduce the ac fan noise?,climate,fan_down,test
+77,set the ac fan to low,climate,fan_down,train
+78,can you turn the fan down?,climate,fan_down,train
+79,"The air conditioner wind speed on the passenger side is too strong, please lower it a bit.",climate,fan_down,train
+80,Slow the fan down,climate,fan_down,train
+81,The fan is so loud I can't hear anything,climate,fan_down,train
+82,That air is blowing right in my face,climate,fan_down,train
+83,I can't hear the radio over the vents,climate,fan_down,test
+84,The wind from the vents is too strong,climate,fan_down,test
+85,My eyes are drying out from the air,climate,fan_down,train
+86,It's too windy inside the car,climate,fan_down,train
+87,The blower is deafening,climate,fan_down,train
+88,My hair is blowing everywhere,climate,fan_down,train
+89,The noise from the vents is driving me crazy,climate,fan_down,train
+90,I can't hear my passenger over the fan,climate,fan_down,train
+91,That gust of air is too much,climate,fan_down,train
+92,The vents are way too aggressive,climate,fan_down,test
+93,turn up the defroster; the view is really bad!,climate,defrost,train
+94,let's turn on the rear defroster too,climate,defrost,train
+95,"let's turn the defroster on, please.",climate,defrost,train
+96,set the windshield defroster; it's fogging up.,climate,defrost,train
+97,Set automatic defogging mode.,climate,defrost,test
+98,"There's frost on the rear windows, could you activate the defrost function?",climate,defrost,train
+99,Activate the automatic defog function.,climate,defrost,train
+100,Defrost the windshield,climate,defrost,train
+101,Activate the defroster,climate,defrost,test
+102,Start the front defrost please,climate,defrost,train
+103,Defog the windows,climate,defrost,test
+104,"my windows are fogging up, help me out!",climate,defrost,train
+105,"windshield is blurry, can we fix that now?",climate,defrost,train
+106,i could use some help with this window fogging!,climate,defrost,test
+107,It's starting to rain and the windows are fogging up quickly.,climate,defrost,test
+108,I can't see out of the windshield,climate,defrost,train
+109,The windshield is all fogged up,climate,defrost,train
+110,There's ice all over the glass,climate,defrost,train
+111,The glass is totally frosted over,climate,defrost,train
+112,I can't see anything through the rear window,climate,defrost,test
+113,The windows are completely misted,climate,defrost,train
+114,It's so foggy I can barely see the road,climate,defrost,train
+115,"Visibility is awful, the glass is all steamed up",climate,defrost,train
+116,can you turn on my seat heater?,seats,seat_heat_on,train
+117,turn the seat heater on for the driver seat,seats,seat_heat_on,test
+118,turn on the seat heater on the driver's side.,seats,seat_heat_on,train
+119,let's put my seat warmer on!,seats,seat_heat_on,test
+120,let's turn on the seat heater for the driver,seats,seat_heat_on,test
+121,"turn on my seat heater, i'm freezing!",seats,seat_heat_on,train
+122,i need the driver's seat warmer,seats,seat_heat_on,train
+123,"Can you tell me if my seat heater is off at the moment? If it is, could you switch it on?",seats,seat_heat_on,train
+124,"Is my seat heater currently disabled? If it is, please activate it now.",seats,seat_heat_on,train
+125,Could you turn on the seat heater? It's really cold out there.,seats,seat_heat_on,train
+126,Turn on all the seat heaters,seats,seat_heat_on,train
+127,My back is freezing,seats,seat_heat_on,train
+128,The seat feels like ice under me,seats,seat_heat_on,train
+129,My legs are cold on this leather seat,seats,seat_heat_on,train
+130,My friend's seat feels like ice,seats,seat_heat_on,train
+131,My kid in the back left is cold and the seat is like ice,seats,seat_heat_on,train
+132,My lower back aches from the cold seat,seats,seat_heat_on,train
+133,This leather is so cold to sit on,seats,seat_heat_on,train
+134,My husband is always cold when he sits in that seat,seats,seat_heat_on,test
+135,The back right seat is freezing for my daughter,seats,seat_heat_on,train
+136,Sitting on this cold seat is killing me,seats,seat_heat_on,test
+137,Everyone's seat is ice cold this morning,seats,seat_heat_on,train
+138,My thighs are freezing on this seat,seats,seat_heat_on,test
+139,please turn off all the seat warmers.,seats,seat_heat_off,test
+140,can you turn off my seat heater now?,seats,seat_heat_off,train
+141,switch off the seat heater for me,seats,seat_heat_off,train
+142,disable the heated seats for me,seats,seat_heat_off,train
+143,shut off both seat heaters,seats,seat_heat_off,train
+144,"i need my seat heater turned off, it's too hot.",seats,seat_heat_off,train
+145,Turn off the driver's seat heater,seats,seat_heat_off,train
+146,Disable the rear right seat heater,seats,seat_heat_off,test
+147,Cut the heat on the front passenger seat,seats,seat_heat_off,train
+148,Please turn off my seat warmer,seats,seat_heat_off,test
+149,Switch off the heated seat on the right in the back,seats,seat_heat_off,train
+150,The seat heater is making it too warm now.,seats,seat_heat_off,train
+151,Now my seat is getting too hot with the heater on.,seats,seat_heat_off,train
+152,It's burning hot sitting here.,seats,seat_heat_off,test
+153,My seat is too hot,seats,seat_heat_off,train
+154,I'm sweating on this seat,seats,seat_heat_off,test
+155,My back is sweating against the seat,seats,seat_heat_off,train
+156,The seat is scorching my passenger,seats,seat_heat_off,train
+157,My seat feels like a hot plate,seats,seat_heat_off,train
+158,My legs are overheating on this seat,seats,seat_heat_off,train
+159,The back seats are way too hot for the kids,seats,seat_heat_off,train
+160,My wife says her seat is too toasty now,seats,seat_heat_off,test
+161,This seat is roasting me,seats,seat_heat_off,train
+162,"open the windows a little bit, please",cabin,window_open,test
+163,the morning air smells nice; i'd like to let it in. please crack the window.,cabin,window_open,train
+164,can we get some fresh air by opening the windows?,cabin,window_open,train
+165,make sure to lower the windows in the back.,cabin,window_open,train
+166,can i lower the windows a bit?,cabin,window_open,train
+167,"i want the windows rolled down, please.",cabin,window_open,train
+168,Could you slightly open the passenger's window?,cabin,window_open,train
+169,Open my window fully please.,cabin,window_open,train
+170,Open all windows,cabin,window_open,test
+171,Open the passenger window,cabin,window_open,test
+172,Open the rear windows,cabin,window_open,train
+173,Need a bit of breeze from outside.,cabin,window_open,train
+174,I feel like I'm suffocating in here,cabin,window_open,test
+175,The air in the car feels too stagnant for me to concentrate.,cabin,window_open,train
+176,The air in the car feels a bit stale for a long phone call,cabin,window_open,train
+177,It's getting hard to breathe in this car,cabin,window_open,train
+178,The air feels stale in here after being parked for a while.,cabin,window_open,train
+179,I need some fresh air,cabin,window_open,train
+180,It smells weird in here,cabin,window_open,test
+181,I need to talk to the guy at the drive-through,cabin,window_open,train
+182,The air in here is stale,cabin,window_open,test
+183,I need to hand the ticket to the parking attendant,cabin,window_open,train
+184,I can't breathe in here,cabin,window_open,train
+185,close the driver's side window,cabin,window_close,test
+186,"please, let's keep the windows up.",cabin,window_close,train
+187,"it's dusty, close the windows!",cabin,window_close,test
+188,"shut those windows, it's too loud with the kids.",cabin,window_close,train
+189,i prefer the windows closed to keep the snow out of the car.,cabin,window_close,train
+190,"shut the windows, please.",cabin,window_close,train
+191,"Close all windows, we're entering a tunnel.",cabin,window_close,train
+192,"My friend's coming, close up my side.",cabin,window_close,test
+193,Please close all the windows.,cabin,window_close,train
+194,Shut the window,cabin,window_close,train
+195,Put the window up,cabin,window_close,train
+196,It's starting to drizzle outside,cabin,window_close,test
+197,The street noise is too distracting for me to concentrate.,cabin,window_close,train
+198,There's a lot of wind blowing in here.,cabin,window_close,train
+199,I need to sound professional on this interview call despite being in my car.,cabin,window_close,test
+200,It's getting too cold with the window open.,cabin,window_close,train
+201,Let's stop breathing in all these fumes from that truck.,cabin,window_close,test
+202,It's starting to rain,cabin,window_close,train
+203,The wind is messing up my hair,cabin,window_close,train
+204,The exhaust smell is coming in,cabin,window_close,train
+205,Dust is blowing in my face,cabin,window_close,train
+206,I can hear the truck next to us way too loudly,cabin,window_close,train
+207,My papers are flying everywhere,cabin,window_close,train
+208,Boost the volume on this audiobook.,media,volume_up,test
+209,I am straining to hear the audiobook.,media,volume_up,train
+210,I can barely hear this song.,media,volume_up,train
+211,I keep leaning toward the speaker to catch the lyrics.,media,volume_up,test
+212,I wish the chorus came through more clearly.,media,volume_up,test
+213,Increase the speaker output.,media,volume_up,train
+214,increase the volume please,media,volume_up,train
+215,Make the music louder.,media,volume_up,train
+216,move the volume up a little,media,volume_up,test
+217,Please bring up the volume.,media,volume_up,train
+218,That guitar solo is way too quiet.,media,volume_up,test
+219,That interview is hard to hear at this level.,media,volume_up,train
+220,The bass is barely noticeable right now.,media,volume_up,test
+221,The dialogue fades into the cabin noise.,media,volume_up,train
+222,The highway noise is drowning out the music.,media,volume_up,train
+223,The music is almost inaudible.,media,volume_up,train
+224,The music is quieter than I expected.,media,volume_up,train
+225,The navigation voice is buried under the tires.,media,volume_up,train
+226,The radio is barely coming through.,media,volume_up,train
+227,The rain is louder than our playlist.,media,volume_up,train
+228,The singer sounds like they are whispering.,media,volume_up,test
+229,"This is my favorite part, but it sounds so distant.",media,volume_up,train
+230,This track needs more punch.,media,volume_up,train
+231,Turn the audio up one level.,media,volume_up,test
+232,We can hardly hear the announcements on the radio.,media,volume_up,train
+233,I keep missing what the narrator says.,media,volume_up,train
+234,Please turn up the podcast audio.,media,volume_up,train
+235,This chapter is too soft to follow.,media,volume_up,train
+236,Everything sounds muffled compared with before.,media,volume_up,test
+237,I cannot make out the words in this podcast.,media,volume_up,train
+238,Raise the radio volume.,media,volume_up,train
+239,The vocals are getting lost under the road noise.,media,volume_up,train
+240,This track sounds far too faint in the cabin.,media,volume_up,train
+241,turn up the volume,media,volume_up,train
+242,We are losing the melody beneath the wind.,media,volume_up,train
+243,Drop the speaker volume a little.,media,volume_down,train
+244,I cannot focus with the speakers this intense.,media,volume_down,train
+245,I cannot have a normal chat with this volume.,media,volume_down,train
+246,I do not want the music drowning us out.,media,volume_down,train
+247,I need a little peace from this booming track.,media,volume_down,train
+248,I wish the background music were less intrusive.,media,volume_down,train
+249,Lower the volume by two steps.,media,volume_down,train
+250,Make the speakers quieter.,media,volume_down,train
+251,My ears are ringing from the volume.,media,volume_down,train
+252,Please lower the podcast volume.,media,volume_down,test
+253,please lower the speaker volume,media,volume_down,train
+254,Take the sound down a notch.,media,volume_down,test
+255,That commercial is suddenly blasting.,media,volume_down,test
+256,The bass is rattling my head.,media,volume_down,test
+257,The chorus is practically shaking the windows.,media,volume_down,train
+258,The commentary is louder than it needs to be.,media,volume_down,test
+259,The podcast is shouting at me.,media,volume_down,train
+260,The sound is startling the baby.,media,volume_down,train
+261,The speakers are much too loud for a conversation.,media,volume_down,test
+262,This beat is thumping way too hard.,media,volume_down,train
+263,This music is hurting my ears.,media,volume_down,train
+264,This playlist is overwhelming right now.,media,volume_down,train
+265,This song is far too intense for me.,media,volume_down,train
+266,Those speakers are overpowering the cabin.,media,volume_down,train
+267,Turn the music down.,media,volume_down,train
+268,make the volume lower,media,volume_down,train
+269,The radio feels painfully loud.,media,volume_down,test
+270,We are having to shout over the music.,media,volume_down,train
+271,Decrease the audio level.,media,volume_down,train
+272,I am getting a headache from the noise.,media,volume_down,test
+273,I can barely hear myself think over the radio.,media,volume_down,train
+274,Reduce the radio volume.,media,volume_down,test
+275,The announcer's voice feels uncomfortably loud.,media,volume_down,train
+276,The audio startles me every time a track begins.,media,volume_down,train
+277,This song is blasting through the cabin.,media,volume_down,train
+278,A moment of silence from the speakers would help.,media,play_pause,train
+279,I am ready to pick up where the podcast left off.,media,play_pause,train
+280,I am trying to listen to the person next to me.,media,play_pause,train
+281,I could use the next part of my audiobook.,media,play_pause,test
+282,I do not want the track continuing while we talk.,media,play_pause,train
+283,"I need to hear the directions, not the song.",media,play_pause,test
+284,I need to think without a soundtrack.,media,play_pause,train
+285,I would like some music while we wait.,media,play_pause,train
+286,I would rather the music not keep playing.,media,play_pause,train
+287,Let me concentrate for a minute without the music.,media,play_pause,test
+288,Let's have a quiet moment instead of the radio.,media,play_pause,train
+289,"Nothing is playing, and I would rather hear the radio.",media,play_pause,train
+290,Pause the music.,media,play_pause,train
+291,Pause this podcast.,media,play_pause,train
+292,play my jazz playlist,media,play_pause,test
+293,Play the music.,media,play_pause,train
+294,Put the audio back on.,media,play_pause,test
+295,Resume my playlist.,media,play_pause,train
+296,Start the podcast.,media,play_pause,test
+297,That audiobook chapter can continue now.,media,play_pause,test
+298,That playlist would be nice to hear again.,media,play_pause,train
+299,The audiobook is distracting me right now.,media,play_pause,train
+300,The drive feels too quiet without our playlist.,media,play_pause,train
+301,The silence is getting awkward; some tunes would help.,media,play_pause,train
+302,This is an important call; the podcast can wait.,media,play_pause,train
+303,I miss having something playing in the car.,media,play_pause,train
+304,Stop the playback for a moment.,media,play_pause,train
+305,That podcast is making it hard to follow this conversation.,media,play_pause,train
+306,A little music could make this traffic bearable.,media,play_pause,train
+307,Could use a soundtrack for this stretch.,media,play_pause,test
+308,Hold the track here.,media,play_pause,train
+309,I have had enough audio for the moment.,media,play_pause,train
+310,It would be nice to hear my favorite songs again.,media,play_pause,test
+311,Play my saved album.,media,play_pause,train
+312,Some background music would be nice.,media,play_pause,train
+313,I read that loud music can affect hearing.,media,no_action,train
+314,"At this rate, we will be out of charge shortly.",navigation,find_charging,train
+315,Find a charging station near this exit.,navigation,find_charging,train
+316,I am worried the battery will run out soon.,navigation,find_charging,train
+317,I do not see us reaching home on this battery level.,navigation,find_charging,train
+318,I would like somewhere to plug in before the next junction.,navigation,find_charging,test
+319,I would rather not risk running out of charge.,navigation,find_charging,test
+320,I'd rather plug in before entering the remote stretch.,navigation,find_charging,train
+321,Locate an EV charging station within five miles.,navigation,find_charging,train
+322,Looks like one more charging stop is necessary.,navigation,find_charging,train
+323,Our range estimate is dropping fast; a charging stop would help.,navigation,find_charging,test
+324,Search for an available charging station nearby.,navigation,find_charging,test
+325,Search for electric vehicle charging stations nearby.,navigation,find_charging,test
+326,Show charging stations along our route.,navigation,find_charging,train
+327,Show nearest EV charging station,navigation,find_charging,test
+328,Show the closest fast-charging station.,navigation,find_charging,train
+329,That battery is not going to last much longer.,navigation,find_charging,train
+330,That low-battery warning has been on for a while.,navigation,find_charging,test
+331,The battery level is almost empty.,navigation,find_charging,train
+332,The remaining battery will not cover the rest of the trip.,navigation,find_charging,train
+333,There is barely enough battery range left for this drive.,navigation,find_charging,train
+334,We have almost no battery left for the next stretch.,navigation,find_charging,train
+335,We need some battery buffer before the steep climb.,navigation,find_charging,train
+336,We should get some charge before leaving town.,navigation,find_charging,train
+337,We should probably top up the battery before the highway.,navigation,find_charging,train
+338,We will need to recharge before we reach the mountains.,navigation,find_charging,train
+339,I do not think we will make it without recharging.,navigation,find_charging,train
+340,Look up EV charging stations on the map.,navigation,find_charging,train
+341,We are running low on charge and might need a stop soon.,navigation,find_charging,train
+342,Find somewhere to charge the vehicle.,navigation,find_charging,train
+343,Find the nearest EV charging station.,navigation,find_charging,train
+344,I hope there is a station before the battery runs out.,navigation,find_charging,train
+345,I would feel better if we charged the vehicle soon.,navigation,find_charging,test
+346,The predicted arrival charge looks uncomfortably low.,navigation,find_charging,train
+347,This might be a good time to find a charging station.,navigation,find_charging,test
+348,We could use a charging break before continuing.,navigation,find_charging,train
+349,Begin navigation to my saved home location.,navigation,navigate_home,train
+350,I am done with errands and ready for home.,navigation,navigate_home,train
+351,I am ready to head back home.,navigation,navigate_home,train
+352,I do not feel like staying out much longer.,navigation,navigate_home,train
+353,I have to be back at home before dinner.,navigation,navigate_home,test
+354,I need to be back at my place before it gets dark.,navigation,navigate_home,train
+355,I need to get back to my house now.,navigation,navigate_home,train
+356,I want to end this outing at home.,navigation,navigate_home,train
+357,I would feel better if we were going home.,navigation,navigate_home,test
+358,I would prefer going straight back to my house.,navigation,navigate_home,train
+359,I would rather finish the trip at home.,navigation,navigate_home,train
+360,"Let's finish the ride where we started, at home.",navigation,navigate_home,train
+361,Let's wrap this up and go back home.,navigation,navigate_home,train
+362,"Nothing else is left on my list, so home is next.",navigation,navigate_home,train
+363,Our place sounds like the right destination now.,navigation,navigate_home,test
+364,Please guide us home.,navigation,navigate_home,train
+365,Set home as the destination.,navigation,navigate_home,test
+366,Show directions to our house.,navigation,navigate_home,train
+367,Start the route home.,navigation,navigate_home,test
+368,Take us home.,navigation,navigate_home,test
+369,The next stop should probably be our place.,navigation,navigate_home,test
+370,This outing is over for me; let's head back.,navigation,navigate_home,train
+371,Use my saved address and navigate there.,navigation,navigate_home,train
+372,We can call it a day and head back.,navigation,navigate_home,train
+373,We should start heading toward our home address.,navigation,navigate_home,train
+374,I would like to be back at my apartment soon.,navigation,navigate_home,test
+375,"It's getting late, and I'd like to be home.",navigation,navigate_home,train
+376,Route us back to the house.,navigation,navigate_home,train
+377,I have everything I need; time to head home.,navigation,navigate_home,train
+378,I have had enough driving for today; home sounds good.,navigation,navigate_home,train
+379,I think we should make our way back.,navigation,navigate_home,test
+380,I wish we were on our way to the house.,navigation,navigate_home,train
+381,Navigate to my home address.,navigation,navigate_home,train
+382,Open the fastest route home.,navigation,navigate_home,train
+383,We should get back before the evening gets too late.,navigation,navigate_home,train
+384,Avoid this road and recalculate the route.,navigation,reroute,train
+385,Change the route to avoid the closure.,navigation,reroute,train
+386,Find a faster route to our destination.,navigation,reroute,train
+387,I do not think this route is moving at all.,navigation,reroute,train
+388,I hope there is an easier way around downtown.,navigation,reroute,test
+389,I would prefer not to drive through the construction zone.,navigation,reroute,test
+390,"If we stay on this road, we will be late.",navigation,reroute,train
+391,Please choose another route.,navigation,reroute,test
+392,Recalculate navigation from our current position.,navigation,reroute,test
+393,Show a different way to our destination.,navigation,reroute,test
+394,Take us around the traffic jam.,navigation,reroute,train
+395,That highway entrance is closed today.,navigation,reroute,train
+396,That street is closed to cars right now.,navigation,reroute,train
+397,The bridge we planned to cross is closed.,navigation,reroute,test
+398,The traffic jam is getting worse; another way would help.,navigation,reroute,train
+399,There must be a better way around this congestion.,navigation,reroute,train
+400,This detour has put us off the planned route.,navigation,reroute,test
+401,This lane is backed up for miles.,navigation,reroute,train
+402,This road is completely blocked ahead.,navigation,reroute,test
+403,Those directions are taking us into heavy congestion.,navigation,reroute,train
+404,We are going in circles on these directions.,navigation,reroute,train
+405,We are stuck and need another way through.,navigation,reroute,train
+406,We cannot continue straight because of the barricade.,navigation,reroute,test
+407,We may need a different road to reach the destination.,navigation,reroute,train
+408,We will not get through this roadwork quickly.,navigation,reroute,train
+409,I think we took the wrong turn back there.,navigation,reroute,train
+410,There must be a quicker alternative from here.,navigation,reroute,train
+411,Update the directions after the missed exit.,navigation,reroute,train
+412,Find an alternate route.,navigation,reroute,train
+413,I think this is the wrong highway for our destination.,navigation,reroute,train
+414,It feels like this route is sending us the wrong direction.,navigation,reroute,train
+415,Reroute around the traffic.,navigation,reroute,train
+416,The current route is taking much longer than expected.,navigation,reroute,train
+417,The mapped road no longer seems accessible.,navigation,reroute,train
+418,We seem to have missed our exit.,navigation,reroute,train
+419,Alaska has some very cold roads in winter.,other,no_action,train
+420,Charging networks use several connector standards.,other,no_action,train
+421,EV charging stations have become more common recently.,other,no_action,train
+422,I read an article about route-planning algorithms.,other,no_action,train
+423,My roommate is studying transportation planning.,other,no_action,train
+424,Several new charging plugs were installed at work.,other,no_action,test
+425,Some people prefer scenic routes over highways.,other,no_action,train
+426,The battery technology seminar was interesting.,other,no_action,train
+427,The car in the advertisement had a large battery.,other,no_action,test
+428,The city plans to build another parking garage.,other,no_action,train
+429,The map on the classroom wall is outdated.,other,no_action,train
+430,We visited a charging station on our previous trip.,other,no_action,test
+431,My cousin installed a home charger last month.,other,no_action,train
+432,My friend lives close to the highway exit.,other,no_action,train
+433,There is a famous charging company in Europe.,other,no_action,test
+434,Traffic congestion is a major issue in large cities.,other,no_action,train
+435,"Last summer, our road trip took three days.",other,no_action,train
+436,That closed bridge was repaired last year.,other,no_action,train
+437,The highway signs were changed last spring.,other,no_action,train
+438,The weather forecast says there may be road closures tomorrow.,other,no_action,test
+439,please give me a quick weather update,other,no_action,train
+440,what's the weather like around here?,other,no_action,train
+441,what can you do for me?,other,no_action,train
+442,what time will we arrive?,other,no_action,test
+443,let's have a chat about the weather!,other,no_action,test
+444,i'd love to have a hot cup of coffee,other,no_action,test
+445,let's check the weather for today,other,no_action,train
+446,is it going to rain?,other,no_action,train
+447,I love how warm it is this week,other,no_action,train
+448,The weather forecast says it'll snow tomorrow,other,no_action,test
+449,This car has really comfortable seats,other,no_action,train
+450,I need to get the AC fixed sometime,other,no_action,test
+451,My sister loves heated seats,other,no_action,train
+452,It was so hot at the beach yesterday,other,no_action,train
+453,My window got stuck once and the repair cost me a lot,other,no_action,test
+454,Defrosting a turkey takes forever,other,no_action,train
+455,I always keep a blanket in the trunk,other,no_action,train
+456,Heated seats are a great invention,other,no_action,train
+457,The fan in my apartment is broken,other,no_action,train
+458,My dad used to scrape ice off the windshield every morning,other,no_action,train
+459,I bought a new jacket for winter,other,no_action,test
+460,They say it'll be a hot summer,other,no_action,test
+461,I like the way the sunroof looks,other,no_action,test
+462,It was so windy at the game last night,other,no_action,test
+463,The mechanic said the AC compressor is fine,other,no_action,train
+464,I don't like cold weather,other,no_action,train
+465,I read that cars heat up fast in summer,other,no_action,train
+466,My grandmother always feels cold at home,other,no_action,test
+467,The windshield wipers need replacing,other,no_action,train
+468,Remember to buy ice for the party,other,no_action,train
+469,Fog is common in the valley in the mornings,other,no_action,train
+470,I wonder how much a new fan belt costs,other,no_action,train
+471,My neighbor leaves his windows open all night,other,no_action,train
+472,Sunroofs are overrated,other,no_action,train
+473,I love the smell of this new car,other,no_action,train
+474,The seat fabric is nice and soft,other,no_action,train
+475,It was a chilly morning for the run,other,no_action,train
+476,The AC at the office is always too cold,other,no_action,train
+477,I should buy sunshades,other,no_action,train
+478,Window tinting laws vary by state,other,no_action,train
+479,My daughter wants a heated blanket for her birthday,other,no_action,train
+480,It's the hottest day of the year according to the news,other,no_action,train
+481,Her seat at the table was right by the window,other,no_action,train
+482,I used to listen to music on long road trips.,other,no_action,train
+483,I wonder how musicians write their lyrics.,other,no_action,train
+484,Music streaming subscriptions keep changing price.,other,no_action,train
+485,Some podcasts are recorded in a studio.,other,no_action,test
+486,That singer has won several awards.,other,no_action,train
+487,That speaker brand sponsors sports events.,other,no_action,test
+488,The band released a new album last week.,other,no_action,train
+489,The coffee shop has music every Friday.,other,no_action,train
+490,The music festival will be held in July.,other,no_action,test
+491,The orchestra performed downtown yesterday.,other,no_action,train
+492,The speakers in my apartment are older than this car.,other,no_action,test
+493,This song reminds me of last summer.,other,no_action,train
+494,My cousin bought a new set of headphones.,other,no_action,test
+495,Our neighbors enjoy classical music.,other,no_action,train
+496,The documentary was about the history of jazz.,other,no_action,train
+497,I remember learning guitar as a child.,other,no_action,train
+498,My brother works for a radio station.,other,no_action,train
+499,The concert tickets sold out in minutes.,other,no_action,train
+500,The radio tower near campus was renovated.,other,no_action,train

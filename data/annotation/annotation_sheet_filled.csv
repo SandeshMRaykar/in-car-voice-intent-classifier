@@ -1,0 +1,105 @@
+id,text,annotator_intent
+206,I can hear the truck next to us way too loudly,no_action
+420,Charging networks use several connector standards.,no_action
+263,This music is hurting my ears.,volume_down
+394,Take us around the traffic jam.,reroute
+426,The battery technology seminar was interesting.,no_action
+486,That singer has won several awards.,no_action
+413,I think this is the wrong highway for our destination.,reroute
+258,The commentary is louder than it needs to be.,volume_down
+460,They say it'll be a hot summer,no_action
+412,Find an alternate route.,reroute
+205,Dust is blowing in my face,no_action
+307,Could use a soundtrack for this stretch.,play_pause
+230,This track needs more punch.,volume_up
+399,There must be a better way around this congestion.,reroute
+440,what's the weather like around here?,no_action
+228,The singer sounds like they are whispering.,volume_up
+182,The air in here is stale,no_action
+272,I am getting a headache from the noise.,volume_down
+330,That low-battery warning has been on for a while.,find_charging
+183,I need to hand the ticket to the parking attendant,no_action
+137,Everyone's seat is ice cold this morning,temp_up
+259,The podcast is shouting at me.,volume_down
+126,Turn on all the seat heaters,temp_up
+445,let's check the weather for today,no_action
+494,My cousin bought a new set of headphones.,no_action
+431,My cousin installed a home charger last month.,no_action
+271,Decrease the audio level.,volume_down
+253,please lower the speaker volume,volume_down
+294,Put the audio back on.,play_pause
+473,I love the smell of this new car,no_action
+58,I can barely feel any air coming out,fan_up
+114,It's so foggy I can barely see the road,defrost
+477,I should buy sunshades,no_action
+136,Sitting on this cold seat is killing me,seat_heat_on
+336,We should get some charge before leaving town.,find_charging
+364,Please guide us home.,navigate_home
+160,My wife says her seat is too toasty now,seat_heat_off
+173,Need a bit of breeze from outside.,window_open
+15,My hands are numb,temp_up
+44,I'm overheating,temp_down
+404,We are going in circles on these directions.,reroute
+400,This detour has put us off the planned route.,reroute
+22,I wish it were a little cozier in here,temp_up
+369,The next stop should probably be our place.,no_action
+456,Heated seats are a great invention,no_action
+236,Everything sounds muffled compared with before.,no_action
+35,I'm getting uncomfortably warm watching this video on the dashboard screen.,no_action
+223,The music is almost inaudible.,volume_up
+343,Find the nearest EV charging station.,find_charging
+237,I cannot make out the words in this podcast.,volume_up
+489,The coffee shop has music every Friday.,no_action
+293,Play the music.,play_pause
+463,The mechanic said the AC compressor is fine,no_action
+195,Put the window up,window_close
+288,Let's have a quiet moment instead of the radio.,play_pause
+371,Use my saved address and navigate there.,navigate_home
+176,The air in the car feels a bit stale for a long phone call,fan_up
+434,Traffic congestion is a major issue in large cities.,no_action
+218,That guitar solo is way too quiet.,no_action
+365,Set home as the destination.,navigate_home
+113,The windows are completely misted,defrost
+127,My back is freezing,seat_heat_on
+38,I'm starting to sweat,temp_down
+306,A little music could make this traffic bearable.,play_pause
+324,Search for an available charging station nearby.,find_charging
+107,It's starting to rain and the windows are fogging up quickly.,defrost
+471,My neighbor leaves his windows open all night,no_action
+298,That playlist would be nice to hear again.,play_pause
+199,I need to sound professional on this interview call despite being in my car.,no_action
+84,The wind from the vents is too strong,fan_down
+150,The seat heater is making it too warm now.,seat_heat_off
+104,"my windows are fogging up, help me out!",defrost
+196,It's starting to drizzle outside,no_action
+406,We cannot continue straight because of the barricade.,reroute
+378,I have had enough driving for today; home sounds good.,navigate_home
+149,Switch off the heated seat on the right in the back,seat_heat_off
+153,My seat is too hot,seat_heat_off
+91,That gust of air is too much,no_action
+172,Open the rear windows,window_open
+61,I can hardly tell the vents are on,fan_up
+130,My friend's seat feels like ice,seat_heat_on
+224,The music is quieter than I expected.,volume_up
+67,I want more air coming through,fan_up
+448,The weather forecast says it'll snow tomorrow,no_action
+359,I would rather finish the trip at home.,no_action
+57,Increase the airflow,fan_up
+265,This song is far too intense for me.,play_pause
+342,Find somewhere to charge the vehicle.,find_charging
+329,That battery is not going to last much longer.,find_charging
+300,The drive feels too quiet without our playlist.,play_pause
+377,I have everything I need; time to head home.,navigate_home
+80,Slow the fan down,fan_down
+34,Can you turn down the heater,temp_down
+11,Warm up the car please,temp_up
+103,Defog the windows,defrost
+334,We have almost no battery left for the next stretch.,find_charging
+159,The back seats are way too hot for the kids,seat_heat_off
+21,Why is it so chilly in this car,temp_up
+81,The fan is so loud I can't hear anything,fan_down
+12,The directions are hard to follow with this cold air blasting.,fan_down
+90,I can't hear my passenger over the fan,fan_down
+45,It's stifling hot,temp_down
+68,That trickle of air isn't cutting it,no_action
+444,i'd love to have a hot cup of coffee,no_action

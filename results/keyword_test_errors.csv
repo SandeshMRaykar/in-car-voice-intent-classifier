@@ -1,0 +1,10 @@
+id,text,domain,intent,split,pred
+83,I can't hear the radio over the vents,climate,fan_down,test,volume_up
+119,let's put my seat warmer on!,seats,seat_heat_on,test,temp_up
+201,Let's stop breathing in all these fumes from that truck.,cabin,window_close,test,window_open
+236,Everything sounds muffled compared with before.,media,volume_up,test,no_action
+430,We visited a charging station on our previous trip.,other,no_action,test,find_charging
+448,The weather forecast says it'll snow tomorrow,other,no_action,test,window_close
+453,My window got stuck once and the repair cost me a lot,other,no_action,test,reroute
+466,My grandmother always feels cold at home,other,no_action,test,navigate_home
+492,The speakers in my apartment are older than this car.,other,no_action,test,navigate_home

@@ -1,0 +1,17 @@
+,defrost,fan_down,fan_up,find_charging,navigate_home,no_action,play_pause,reroute,seat_heat_off,seat_heat_on,temp_down,temp_up,volume_down,volume_up,window_close,window_open
+defrost,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+fan_down,0,5,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+fan_up,0,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0
+find_charging,0,0,0,9,0,0,0,0,0,0,0,0,0,0,0,0
+navigate_home,0,0,0,0,9,0,0,0,0,0,0,0,0,0,0,0
+no_action,0,0,0,1,2,16,0,1,0,0,0,0,0,0,1,0
+play_pause,0,0,0,0,0,0,9,0,0,0,0,0,0,0,0,0
+reroute,0,0,0,0,0,0,0,9,0,0,0,0,0,0,0,0
+seat_heat_off,0,0,0,0,0,0,0,0,6,0,0,0,0,0,0,0
+seat_heat_on,0,0,0,0,0,0,0,0,0,5,0,1,0,0,0,0
+temp_down,0,0,0,0,0,0,0,0,0,0,6,0,0,0,0,0
+temp_up,0,0,0,0,0,0,0,0,0,0,0,6,0,0,0,0
+volume_down,0,0,0,0,0,0,0,0,0,0,0,0,9,0,0,0
+volume_up,0,0,0,0,0,1,0,0,0,0,0,0,0,8,0,0
+window_close,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,1
+window_open,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6

@@ -1,0 +1,82 @@
+system,id,directness,error_type,intent,pred,text
+distilbert,14,indirect,opposite_direction,temp_up,temp_down,I'm freezing
+distilbert,38,indirect,opposite_direction,temp_down,temp_up,I'm starting to sweat
+distilbert,42,indirect,opposite_direction,temp_down,temp_up,My shirt is sticking to me
+distilbert,51,direct,opposite_direction,fan_up,fan_down,raise the fan speed a little; i'm feeling warm.
+distilbert,53,direct,opposite_direction,fan_up,fan_down,set the fan to high speed; i need a breeze!
+distilbert,68,indirect,opposite_direction,fan_up,fan_down,That trickle of air isn't cutting it
+distilbert,76,direct,opposite_direction,fan_down,fan_up,can we reduce the ac fan noise?
+distilbert,83,indirect,other_confusion,fan_down,volume_down,I can't hear the radio over the vents
+distilbert,92,indirect,opposite_direction,fan_down,fan_up,The vents are way too aggressive
+distilbert,107,indirect,other_confusion,defrost,window_close,It's starting to rain and the windows are fogging up quickly.
+distilbert,112,indirect,other_confusion,defrost,window_open,I can't see anything through the rear window
+distilbert,134,indirect,missed_command,seat_heat_on,no_action,My husband is always cold when he sits in that seat
+distilbert,136,indirect,opposite_direction,seat_heat_on,seat_heat_off,Sitting on this cold seat is killing me
+distilbert,152,indirect,other_confusion,seat_heat_off,temp_down,It's burning hot sitting here.
+distilbert,174,indirect,other_confusion,window_open,temp_down,I feel like I'm suffocating in here
+distilbert,182,indirect,other_confusion,window_open,fan_up,The air in here is stale
+distilbert,185,direct,opposite_direction,window_close,window_open,close the driver's side window
+distilbert,192,indirect,other_confusion,window_close,navigate_home,"My friend's coming, close up my side."
+distilbert,199,indirect,other_confusion,window_close,play_pause,I need to sound professional on this interview call despite being in my car.
+distilbert,211,indirect,opposite_direction,volume_up,volume_down,I keep leaning toward the speaker to catch the lyrics.
+distilbert,216,direct,opposite_direction,volume_up,volume_down,move the volume up a little
+distilbert,218,indirect,opposite_direction,volume_up,volume_down,That guitar solo is way too quiet.
+distilbert,228,indirect,opposite_direction,volume_up,volume_down,The singer sounds like they are whispering.
+distilbert,231,direct,opposite_direction,volume_up,volume_down,Turn the audio up one level.
+distilbert,258,indirect,opposite_direction,volume_down,volume_up,The commentary is louder than it needs to be.
+distilbert,272,indirect,other_confusion,volume_down,window_close,I am getting a headache from the noise.
+distilbert,274,direct,opposite_direction,volume_down,volume_up,Reduce the radio volume.
+distilbert,283,indirect,other_confusion,play_pause,volume_up,"I need to hear the directions, not the song."
+distilbert,363,indirect,other_confusion,navigate_home,reroute,Our place sounds like the right destination now.
+distilbert,369,indirect,other_confusion,navigate_home,reroute,The next stop should probably be our place.
+distilbert,430,n/a,false_alarm,no_action,find_charging,We visited a charging station on our previous trip.
+distilbert,442,n/a,false_alarm,no_action,navigate_home,what time will we arrive?
+distilbert,444,n/a,false_alarm,no_action,temp_up,i'd love to have a hot cup of coffee
+distilbert,450,n/a,false_alarm,no_action,fan_up,I need to get the AC fixed sometime
+fewshot,42,indirect,opposite_direction,temp_down,temp_up,My shirt is sticking to me
+fewshot,152,indirect,other_confusion,seat_heat_off,temp_down,It's burning hot sitting here.
+fewshot,154,indirect,other_confusion,seat_heat_off,temp_down,I'm sweating on this seat
+fewshot,174,indirect,other_confusion,window_open,temp_up,I feel like I'm suffocating in here
+fewshot,180,indirect,opposite_direction,window_open,window_close,It smells weird in here
+fewshot,196,indirect,missed_command,window_close,no_action,It's starting to drizzle outside
+fewshot,199,indirect,missed_command,window_close,no_action,I need to sound professional on this interview call despite being in my car.
+fewshot,201,indirect,opposite_direction,window_close,window_open,Let's stop breathing in all these fumes from that truck.
+fewshot,255,indirect,opposite_direction,volume_down,volume_up,That commercial is suddenly blasting.
+fewshot,424,n/a,false_alarm,no_action,find_charging,Several new charging plugs were installed at work.
+fewshot,460,n/a,false_alarm,no_action,temp_up,They say it'll be a hot summer
+keyword,83,indirect,other_confusion,fan_down,volume_up,I can't hear the radio over the vents
+keyword,119,direct,other_confusion,seat_heat_on,temp_up,let's put my seat warmer on!
+keyword,201,indirect,opposite_direction,window_close,window_open,Let's stop breathing in all these fumes from that truck.
+keyword,236,indirect,missed_command,volume_up,no_action,Everything sounds muffled compared with before.
+keyword,430,n/a,false_alarm,no_action,find_charging,We visited a charging station on our previous trip.
+keyword,448,n/a,false_alarm,no_action,window_close,The weather forecast says it'll snow tomorrow
+keyword,453,n/a,false_alarm,no_action,reroute,My window got stuck once and the repair cost me a lot
+keyword,466,n/a,false_alarm,no_action,navigate_home,My grandmother always feels cold at home
+keyword,492,n/a,false_alarm,no_action,navigate_home,The speakers in my apartment are older than this car.
+roberta,22,indirect,opposite_direction,temp_up,temp_down,I wish it were a little cozier in here
+roberta,42,indirect,other_confusion,temp_down,window_close,My shirt is sticking to me
+roberta,51,direct,other_confusion,fan_up,temp_up,raise the fan speed a little; i'm feeling warm.
+roberta,53,direct,opposite_direction,fan_up,fan_down,set the fan to high speed; i need a breeze!
+roberta,70,direct,opposite_direction,fan_down,fan_up,lower the fan speed a bit
+roberta,71,direct,opposite_direction,fan_down,fan_up,please lower the fan speed.
+roberta,76,direct,opposite_direction,fan_down,fan_up,can we reduce the ac fan noise?
+roberta,83,indirect,other_confusion,fan_down,volume_up,I can't hear the radio over the vents
+roberta,134,indirect,missed_command,seat_heat_on,no_action,My husband is always cold when he sits in that seat
+roberta,152,indirect,other_confusion,seat_heat_off,temp_down,It's burning hot sitting here.
+roberta,174,indirect,other_confusion,window_open,temp_down,I feel like I'm suffocating in here
+roberta,185,direct,opposite_direction,window_close,window_open,close the driver's side window
+roberta,192,indirect,other_confusion,window_close,temp_up,"My friend's coming, close up my side."
+roberta,199,indirect,other_confusion,window_close,volume_up,I need to sound professional on this interview call despite being in my car.
+roberta,201,indirect,opposite_direction,window_close,window_open,Let's stop breathing in all these fumes from that truck.
+roberta,216,direct,opposite_direction,volume_up,volume_down,move the volume up a little
+roberta,218,indirect,other_confusion,volume_up,play_pause,That guitar solo is way too quiet.
+roberta,231,direct,opposite_direction,volume_up,volume_down,Turn the audio up one level.
+roberta,258,indirect,opposite_direction,volume_down,volume_up,The commentary is louder than it needs to be.
+roberta,272,indirect,other_confusion,volume_down,window_close,I am getting a headache from the noise.
+roberta,274,direct,opposite_direction,volume_down,volume_up,Reduce the radio volume.
+roberta,283,indirect,other_confusion,play_pause,volume_up,"I need to hear the directions, not the song."
+roberta,294,direct,other_confusion,play_pause,volume_up,Put the audio back on.
+roberta,442,n/a,false_alarm,no_action,navigate_home,what time will we arrive?
+roberta,444,n/a,false_alarm,no_action,window_open,i'd love to have a hot cup of coffee
+roberta,450,n/a,false_alarm,no_action,find_charging,I need to get the AC fixed sometime
+roberta,461,n/a,false_alarm,no_action,defrost,I like the way the sunroof looks

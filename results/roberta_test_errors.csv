@@ -1,0 +1,28 @@
+id,text,domain,intent,split,pred
+22,I wish it were a little cozier in here,climate,temp_up,test,temp_down
+42,My shirt is sticking to me,climate,temp_down,test,window_close
+51,raise the fan speed a little; i'm feeling warm.,climate,fan_up,test,temp_up
+53,set the fan to high speed; i need a breeze!,climate,fan_up,test,fan_down
+70,lower the fan speed a bit,climate,fan_down,test,fan_up
+71,please lower the fan speed.,climate,fan_down,test,fan_up
+76,can we reduce the ac fan noise?,climate,fan_down,test,fan_up
+83,I can't hear the radio over the vents,climate,fan_down,test,volume_up
+134,My husband is always cold when he sits in that seat,seats,seat_heat_on,test,no_action
+152,It's burning hot sitting here.,seats,seat_heat_off,test,temp_down
+174,I feel like I'm suffocating in here,cabin,window_open,test,temp_down
+185,close the driver's side window,cabin,window_close,test,window_open
+192,"My friend's coming, close up my side.",cabin,window_close,test,temp_up
+199,I need to sound professional on this interview call despite being in my car.,cabin,window_close,test,volume_up
+201,Let's stop breathing in all these fumes from that truck.,cabin,window_close,test,window_open
+216,move the volume up a little,media,volume_up,test,volume_down
+218,That guitar solo is way too quiet.,media,volume_up,test,play_pause
+231,Turn the audio up one level.,media,volume_up,test,volume_down
+258,The commentary is louder than it needs to be.,media,volume_down,test,volume_up
+272,I am getting a headache from the noise.,media,volume_down,test,window_close
+274,Reduce the radio volume.,media,volume_down,test,volume_up
+283,"I need to hear the directions, not the song.",media,play_pause,test,volume_up
+294,Put the audio back on.,media,play_pause,test,volume_up
+442,what time will we arrive?,other,no_action,test,navigate_home
+444,i'd love to have a hot cup of coffee,other,no_action,test,window_open
+450,I need to get the AC fixed sometime,other,no_action,test,find_charging
+461,I like the way the sunroof looks,other,no_action,test,defrost

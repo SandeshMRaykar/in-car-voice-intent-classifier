@@ -1,0 +1,19 @@
+id,intent,annotator_intent,text
+206,window_close,no_action,I can hear the truck next to us way too loudly
+205,window_close,no_action,Dust is blowing in my face
+182,window_open,no_action,The air in here is stale
+183,window_open,no_action,I need to hand the ticket to the parking attendant
+137,seat_heat_on,temp_up,Everyone's seat is ice cold this morning
+126,seat_heat_on,temp_up,Turn on all the seat heaters
+369,navigate_home,no_action,The next stop should probably be our place.
+236,volume_up,no_action,Everything sounds muffled compared with before.
+35,temp_down,no_action,I'm getting uncomfortably warm watching this video on the dashboard screen.
+176,window_open,fan_up,The air in the car feels a bit stale for a long phone call
+218,volume_up,no_action,That guitar solo is way too quiet.
+199,window_close,no_action,I need to sound professional on this interview call despite being in my car.
+196,window_close,no_action,It's starting to drizzle outside
+91,fan_down,no_action,That gust of air is too much
+359,navigate_home,no_action,I would rather finish the trip at home.
+265,volume_down,play_pause,This song is far too intense for me.
+12,temp_up,fan_down,The directions are hard to follow with this cold air blasting.
+68,fan_up,no_action,That trickle of air isn't cutting it

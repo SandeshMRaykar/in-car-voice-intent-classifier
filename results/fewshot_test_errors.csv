@@ -1,0 +1,12 @@
+id,text,domain,intent,split,pred
+42,My shirt is sticking to me,climate,temp_down,test,temp_up
+152,It's burning hot sitting here.,seats,seat_heat_off,test,temp_down
+154,I'm sweating on this seat,seats,seat_heat_off,test,temp_down
+174,I feel like I'm suffocating in here,cabin,window_open,test,temp_up
+180,It smells weird in here,cabin,window_open,test,window_close
+196,It's starting to drizzle outside,cabin,window_close,test,no_action
+199,I need to sound professional on this interview call despite being in my car.,cabin,window_close,test,no_action
+201,Let's stop breathing in all these fumes from that truck.,cabin,window_close,test,window_open
+255,That commercial is suddenly blasting.,media,volume_down,test,volume_up
+424,Several new charging plugs were installed at work.,other,no_action,test,find_charging
+460,They say it'll be a hot summer,other,no_action,test,temp_up

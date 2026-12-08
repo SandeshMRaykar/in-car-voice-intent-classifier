@@ -1,0 +1,35 @@
+id,text,domain,intent,split,pred
+14,I'm freezing,climate,temp_up,test,temp_down
+38,I'm starting to sweat,climate,temp_down,test,temp_up
+42,My shirt is sticking to me,climate,temp_down,test,temp_up
+51,raise the fan speed a little; i'm feeling warm.,climate,fan_up,test,fan_down
+53,set the fan to high speed; i need a breeze!,climate,fan_up,test,fan_down
+68,That trickle of air isn't cutting it,climate,fan_up,test,fan_down
+76,can we reduce the ac fan noise?,climate,fan_down,test,fan_up
+83,I can't hear the radio over the vents,climate,fan_down,test,volume_down
+92,The vents are way too aggressive,climate,fan_down,test,fan_up
+107,It's starting to rain and the windows are fogging up quickly.,climate,defrost,test,window_close
+112,I can't see anything through the rear window,climate,defrost,test,window_open
+134,My husband is always cold when he sits in that seat,seats,seat_heat_on,test,no_action
+136,Sitting on this cold seat is killing me,seats,seat_heat_on,test,seat_heat_off
+152,It's burning hot sitting here.,seats,seat_heat_off,test,temp_down
+174,I feel like I'm suffocating in here,cabin,window_open,test,temp_down
+182,The air in here is stale,cabin,window_open,test,fan_up
+185,close the driver's side window,cabin,window_close,test,window_open
+192,"My friend's coming, close up my side.",cabin,window_close,test,navigate_home
+199,I need to sound professional on this interview call despite being in my car.,cabin,window_close,test,play_pause
+211,I keep leaning toward the speaker to catch the lyrics.,media,volume_up,test,volume_down
+216,move the volume up a little,media,volume_up,test,volume_down
+218,That guitar solo is way too quiet.,media,volume_up,test,volume_down
+228,The singer sounds like they are whispering.,media,volume_up,test,volume_down
+231,Turn the audio up one level.,media,volume_up,test,volume_down
+258,The commentary is louder than it needs to be.,media,volume_down,test,volume_up
+272,I am getting a headache from the noise.,media,volume_down,test,window_close
+274,Reduce the radio volume.,media,volume_down,test,volume_up
+283,"I need to hear the directions, not the song.",media,play_pause,test,volume_up
+363,Our place sounds like the right destination now.,navigation,navigate_home,test,reroute
+369,The next stop should probably be our place.,navigation,navigate_home,test,reroute
+430,We visited a charging station on our previous trip.,other,no_action,test,find_charging
+442,what time will we arrive?,other,no_action,test,navigate_home
+444,i'd love to have a hot cup of coffee,other,no_action,test,temp_up
+450,I need to get the AC fixed sometime,other,no_action,test,fan_up

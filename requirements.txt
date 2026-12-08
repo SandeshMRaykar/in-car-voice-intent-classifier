@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+
+# for the fine-tuning and few-shot scripts (needs a GPU for reasonable speed)
+torch
+transformers
+accelerate
+
+# only for the voice demo
+faster-whisper
+imageio-ffmpeg
